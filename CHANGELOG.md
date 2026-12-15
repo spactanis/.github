@@ -14,7 +14,7 @@ Nothing yet. When something lands, it shows up here first.
 
 ## [2026.12.15] - 2026-12-15
 
-The paperwork release. No code, no half-finished features — just the organization's public face, its terms, and a way to reach the people behind it. Tagged `v20261215`.
+The paperwork release. No code, no half-finished features — just the organization's public face, its terms, its mirrors, and a way to reach the people behind it. Tagged `v20261215` and `v20261215-latest-01`.
 
 ### Added
 
@@ -28,6 +28,7 @@ The paperwork release. No code, no half-finished features — just the organizat
 - **Getting started guide.** Clone, configure, `docker compose up`, then publish and verify signed, pinned dispatches. Commands you can run today, not a diagram of someday.
 - **Roadmap.** Six phases from spec to multi-region relays, with honest status marks instead of optimistic ones.
 - **Governance section.** Open RFC process, no single owner, an editorial independence charter, and exit rights written down where people can hold us to them.
+- **Mirrors on six forges.** GitHub, GitLab, SourceHut, Disroot, Codeberg, and MassCollabs. One story, six doors. If a host goes down, sells out, or changes the rules mid-game, the work doesn't go with it. Clone from two, compare the hashes — that's not paranoia, that's the job.
 - **This changelog.** So the record of what changed lives in the repo, not in someone's memory.
 
 ### Changed
@@ -37,6 +38,7 @@ The paperwork release. No code, no half-finished features — just the organizat
 - **Rewrote the Contact block with details that hold up.** The website moved from the placeholder `spactanis.org` to `https://procyberian.xyz`, press and partnerships now routes to `abuse@qbnetworks.xyz`, and the GPG key ID `0xA45FAA3685170E38` is published in the README. If a message claims to come from us and doesn't verify against that key, it didn't come from us.
 - **Pointed Discussions at the organization board.** The link now goes to `https://github.com/orgs/spactanis/discussions` instead of a single repo's board. One place for the whole federation to argue, propose, and settle things — not five boards nobody reads.
 - **Added the reasoning next to the terms.** The license section now explains the split between spec and code, so the logic sits beside the fine print instead of buried in a footer.
+- **Consolidated this changelog into one honest record.** The split `Unreleased` / `0.1.0` entries are gone. What's here now covers the whole history, from the first README to the mirror table, with nothing rounded off.
 
 ### Fixed
 
@@ -44,5 +46,5 @@ The paperwork release. No code, no half-finished features — just the organizat
 
 ---
 
-[Unreleased]: https://github.com/spactanis/.github/compare/v20261215...HEAD
-[2026.12.15]: https://github.com/spactanis/.github/releases/tag/v20261215
+[Unreleased]: https://github.com/spactanis/.github/compare/v20261215-latest-01...HEAD
+[2026.12.15]: https://github.com/spactanis/.github/releases/tag/v20261215-latest-01

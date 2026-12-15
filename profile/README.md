@@ -175,6 +175,23 @@ The split is deliberate. The spec stays share-alike so nobody forks it into a pr
 
 ---
 
+## Mirrors
+
+Spactanis lives on more than one forge, on purpose. If a host goes down, sells out, or changes the rules mid-game, the work doesn't go with it.
+
+| Forge | Where |
+|---|---|
+| **GitHub** | `https://github.com/spactanis` |
+| **GitLab** | `https://gitlab.com/spactanis` |
+| **SourceHut** | `https://git.sr.ht/~mertgor/spactanis` |
+| **Disroot** | `https://git.disroot.org/spactanis` |
+| **Codeberg** | `https://codeberg.org/spactanis` |
+| **MassCollabs** | `https://source.masscollabs.xyz/spactanis` |
+
+Pick the one you trust. Clone from two. Compare the hashes. That's not paranoia — that's the job.
+
+---
+
 ## Contact
 
 - Web: `https://procyberian.xyz`
