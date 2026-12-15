@@ -173,6 +173,23 @@ We want implementations, audits, and arguments — in that order.
 
 The split is deliberate. The spec stays share-alike so nobody forks it into a private dialect. The code stays copyleft at the network level, because if you run a modified Spactanis node and serve journalism off it, your changes go back to the commons. That's the deal. Take the network, give back the improvements.
 
+Copyright (C) 2026-2027 PSD Authors
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
+
+Full text ships in [LICENSE](./LICENSE).
+
 ---
 
 ## Mirrors
