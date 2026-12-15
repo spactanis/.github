@@ -178,7 +178,7 @@ The split is deliberate. The spec stays share-alike so nobody forks it into a pr
 ## Contact
 
 - Web: `https://procyberian.xyz`
-- Discussions: `https://github.com/spactanis/spactanis-core/discussions`
+- Discussions: `https://github.com/orgs/spactanis/discussions`
 - Press and partnerships: `abuse@qbnetworks.xyz`
 - GPG Key ID: `0xA45FAA3685170E38`
 
