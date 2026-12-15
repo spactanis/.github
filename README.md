@@ -168,8 +168,10 @@ We want implementations, audits, and arguments — in that order.
 
 ## License
 
-- **Specification:** CC BY 4.0
-- **Reference code:** Apache License 2.0
+- **Specification:** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+- **Reference code:** GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later)
+
+The split is deliberate. The spec stays share-alike so nobody forks it into a private dialect. The code stays copyleft at the network level, because if you run a modified Spactanis node and serve journalism off it, your changes go back to the commons. That's the deal. Take the network, give back the improvements.
 
 ---
 
