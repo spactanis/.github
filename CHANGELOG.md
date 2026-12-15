@@ -10,6 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ### Changed
 
+- **New contact details, and a key to check them against.** The website moved to `https://procyberian.xyz`, press and partnerships now goes to `abuse@qbnetworks.xyz`, and the README publishes our GPG key ID, `0xA45FAA3685170E38`. If a message claims to come from us and doesn't verify against that key, it didn't come from us.
 - **Relicensed the spec to CC BY-SA 4.0.** It used to be plain CC BY 4.0. That let anyone fork the specification, twist it into a private dialect, and walk away clean. Share-alike fixes that: if you build on the spec, your version stays open too. No exceptions, no side deals.
 - **Relicensed the reference code to AGPL-3.0-or-later.** It was Apache-2.0. Fine for libraries, wrong for a network. Under the AGPL, if you run a modified Spactanis node and serve journalism off it, your changes come back to the commons. Take the network, give back the improvements. That's the whole bargain.
 - Clarified the license section of the README so the reasoning sits next to the terms, not buried in a footer.

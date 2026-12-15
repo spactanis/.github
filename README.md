@@ -177,9 +177,12 @@ The split is deliberate. The spec stays share-alike so nobody forks it into a pr
 
 ## Contact
 
-- Web: `https://spactanis.org`
+- Web: `https://procyberian.xyz`
 - Discussions: `https://github.com/spactanis/spactanis-core/discussions`
-- Press and partnerships: `hello@spactanis.org`
+- Press and partnerships: `abuse@qbnetworks.xyz`
+- GPG Key ID: `0xA45FAA3685170E38`
+
+Verify before you trust. Signed releases, signed commits, and signed dispatches all trace back to that key. If a message claims to be from us and doesn't check out against `0xA45FAA3685170E38`, it isn't from us.
 
 ---
 
